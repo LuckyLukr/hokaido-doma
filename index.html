@@ -1,0 +1,1266 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hokaido doma</title>
+<meta name="description" content="Světlý podzimní online magazín o dýni hokkaido, vedený přátelskou průvodkyní Dýňovou parťačkou, teď v odvážnějším a hravějším podání. Pozadí hero sekce i dalších bloků ožije výraznějšími organickými tvary a dekorativními dýňovými siluetami, které vytvoří pocit pohybu a radosti hned od prvního scroll" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600;700;800&family=Nunito+Sans:wght@300;400;500;600;700;800&display=swap" />
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+img,video{max-width:100%;height:auto;display:block}
+
+[data-jean-capability]:empty::before {
+  content: attr(data-jean-label);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+  padding: 20px;
+  border: 1px dashed currentColor;
+  border-radius: 10px;
+  opacity: 0.55;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+a[data-jean-deadlink] { cursor: default; }
+</style>
+<style>
+:root {
+  --bg: #fff6e8;
+  --surface: #f8e7cf;
+  --paper: #fffdf8;
+  --text: #3e281f;
+  --orange: #e96e22;
+  --terra: #b94f2c;
+  --peach: #f2a65a;
+  --line: rgba(62, 40, 31, .14);
+  --shadow: 0 18px 40px rgba(62, 40, 31, .12);
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-x-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Nunito Sans", sans-serif;
+  overflow-x: hidden;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.pumpkin-site { min-height: 100vh; overflow: hidden; }
+
+.section-shell {
+  width: min(1160px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 74px;
+  padding: 14px 20px;
+  background: rgba(255, 246, 232, .94);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(14px);
+}
+
+.brand {
+  color: var(--terra);
+  font-family: "Fraunces", serif;
+  font-size: 1.35rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.site-nav {
+  display: none;
+  align-items: center;
+  gap: 22px;
+  margin-left: auto;
+  font-size: .9rem;
+  font-weight: 800;
+}
+
+.site-nav a,
+.footer-links a { transition: color .2s ease; }
+
+.site-nav a:hover,
+.footer-links a:hover { color: var(--orange); }
+
+.header-cta {
+  margin-left: auto;
+  padding: 10px 15px;
+  border-radius: 13px;
+  background: var(--orange);
+  color: var(--paper);
+  box-shadow: 0 4px 0 var(--terra);
+  font-size: .82rem;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  gap: 38px;
+  padding-top: 68px;
+  padding-bottom: 78px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  top: -100px;
+  right: -140px;
+  width: 440px;
+  height: 440px;
+  border-radius: 48% 52% 62% 38% / 44% 40% 60% 56%;
+  background: var(--peach);
+  opacity: .38;
+  transform: rotate(18deg);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  bottom: 30px;
+  left: -130px;
+  width: 280px;
+  height: 180px;
+  border-radius: 60% 40% 45% 55%;
+  background: var(--orange);
+  opacity: .12;
+  transform: rotate(-20deg);
+}
+
+.eyebrow {
+  margin: 0 0 15px;
+  color: var(--terra);
+  font-size: .75rem;
+  font-weight: 900;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.hero h1,
+h2,
+h3 {
+  font-family: "Fraunces", serif;
+}
+
+.hero h1 {
+  max-width: 670px;
+  margin: 0;
+  font-size: clamp(3.25rem, 14vw, 7.8rem);
+  font-weight: 800;
+  letter-spacing: -.065em;
+  line-height: .92;
+}
+
+h1 em,
+h2 em { color: var(--orange); font-style: italic; }
+
+.hero-text {
+  max-width: 560px;
+  margin: 25px 0 0;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 13px 21px;
+  border-radius: 15px;
+  font-weight: 900;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+.button-primary {
+  background: var(--orange);
+  color: var(--paper);
+  box-shadow: 0 6px 0 var(--terra), 0 12px 20px rgba(185, 79, 44, .2);
+}
+
+.button-secondary {
+  border: 2px solid var(--terra);
+  color: var(--terra);
+}
+
+.hero-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 340px;
+  margin-top: 30px;
+  color: var(--terra);
+  font-size: .84rem;
+  font-weight: 800;
+  transform: rotate(-2deg);
+}
+
+.doodle-star { color: var(--orange); font-size: 1.4rem; }
+
+.hero-art {
+  position: relative;
+  min-height: 330px;
+  isolation: isolate;
+}
+
+.hero-image-wrap {
+  position: absolute;
+  top: 18px;
+  right: 0;
+  z-index: 1;
+  width: 84%;
+  height: 270px;
+  overflow: hidden;
+  border: 9px solid var(--paper);
+  border-radius: 45% 55% 34% 66% / 42% 34% 66% 58%;
+  box-shadow: var(--shadow);
+  transform: rotate(5deg);
+}
+
+.hero-image-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(233, 110, 34, .1), rgba(62, 40, 31, .18));
+}
+
+.hero-image-wrap img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.pumpkin {
+  position: absolute;
+  width: 150px;
+  height: 112px;
+  border-radius: 46% 54% 44% 56% / 52% 48% 52% 48%;
+  background: linear-gradient(100deg, #c95520, #f18a35 50%, #d85e20);
+  box-shadow: inset 13px 0 rgba(255, 203, 123, .22), inset -13px 0 rgba(105, 42, 25, .16);
+}
+
+.pumpkin::before,
+.pumpkin::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  bottom: 0;
+  width: 35%;
+  border-radius: 50%;
+  border: 4px solid rgba(128, 49, 28, .18);
+}
+
+.pumpkin::before { left: 31%; }
+.pumpkin::after { left: 3%; }
+
+.pumpkin i {
+  position: absolute;
+  top: -20px;
+  left: 48%;
+  width: 16px;
+  height: 25px;
+  border-radius: 70% 30% 50% 50%;
+  background: var(--terra);
+  transform: rotate(8deg);
+}
+
+.pumpkin b {
+  position: absolute;
+  top: -20px;
+  left: 56%;
+  width: 40px;
+  height: 22px;
+  border-radius: 100% 0;
+  background: #789044;
+  transform: rotate(-20deg);
+}
+
+.pumpkin-large {
+  bottom: 5px;
+  left: 0;
+  z-index: 2;
+  transform: rotate(-12deg);
+}
+
+.hero-sticker {
+  position: absolute;
+  right: 1%;
+  bottom: -5px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 94px;
+  height: 94px;
+  border-radius: 50%;
+  background: var(--terra);
+  color: var(--paper);
+  font-family: "Fraunces", serif;
+  font-size: .9rem;
+  line-height: 1.05;
+  text-align: center;
+  transform: rotate(12deg);
+  box-shadow: 0 7px 0 rgba(62, 40, 31, .16);
+}
+
+.hero-sticker strong { color: #ffd29b; font-size: 1.1rem; }
+
+.features,
+.tips-section,
+.gallery-section { padding-block: 76px; }
+
+.section-heading { max-width: 650px; }
+
+.section-heading h2,
+.how-copy h2,
+.cta-copy h2 {
+  margin: 0;
+  font-size: clamp(2.45rem, 7vw, 4.8rem);
+  letter-spacing: -.06em;
+  line-height: .98;
+}
+
+.section-heading h2 span,
+.how-copy h2 em { color: var(--terra); }
+
+.section-heading > p:last-child {
+  max-width: 560px;
+  margin: 20px 0 0;
+  line-height: 1.7;
+}
+
+.feature-grid {
+  display: grid;
+  gap: 18px;
+  margin-top: 42px;
+}
+
+.feature-card {
+  position: relative;
+  min-height: 290px;
+  padding: 28px;
+  overflow: hidden;
+  border-radius: 25px;
+  border: 2px solid rgba(62, 40, 31, .08);
+  box-shadow: 0 12px 26px rgba(62, 40, 31, .08);
+}
+
+.feature-card::after {
+  content: "";
+  position: absolute;
+  right: -38px;
+  bottom: -50px;
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  background: rgba(255, 246, 232, .2);
+}
+
+.feature-card-orange { background: var(--orange); color: var(--paper); transform: rotate(-1deg); }
+.feature-card-cream { background: var(--surface); transform: rotate(1.3deg); }
+.feature-card-terra { background: var(--terra); color: var(--paper); transform: rotate(-.5deg); }
+
+.feature-icon {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.card-number {
+  position: absolute;
+  top: 27px;
+  right: 28px;
+  margin: 0;
+  font-size: .8rem;
+  font-weight: 900;
+  opacity: .65;
+}
+
+.feature-card h3 {
+  max-width: 220px;
+  margin: 45px 0 10px;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.feature-card p:not(.card-number) {
+  max-width: 290px;
+  margin: 0;
+  font-size: .92rem;
+  line-height: 1.55;
+  opacity: .88;
+}
+
+.feature-card a {
+  position: absolute;
+  bottom: 25px;
+  left: 28px;
+  font-weight: 900;
+  font-size: .88rem;
+}
+
+.feature-card a span { margin-left: 8px; font-size: 1.15rem; }
+
+.how-section {
+  position: relative;
+  padding-block: 84px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.how-section::before {
+  content: "";
+  position: absolute;
+  top: -80px;
+  right: -100px;
+  width: 280px;
+  height: 220px;
+  border-radius: 50% 50% 40% 60%;
+  background: var(--orange);
+  opacity: .13;
+  transform: rotate(25deg);
+}
+
+.how-layout {
+  display: grid;
+  gap: 55px;
+  align-items: center;
+}
+
+.how-visual {
+  position: relative;
+  min-height: 370px;
+}
+
+.how-visual img {
+  position: absolute;
+  inset: 28px 15px 15px 28px;
+  width: calc(100% - 43px);
+  height: calc(100% - 43px);
+  object-fit: cover;
+  border: 8px solid var(--paper);
+  border-radius: 48% 52% 60% 40% / 39% 49% 51% 61%;
+  box-shadow: var(--shadow);
+  transform: rotate(-5deg);
+}
+
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--orange);
+}
+
+.shape-one { width: 95px; height: 95px; top: 0; right: 0; opacity: .65; }
+.shape-two { width: 125px; height: 85px; bottom: 0; left: 0; background: var(--terra); opacity: .7; transform: rotate(20deg); }
+
+.hand-note {
+  position: absolute;
+  right: 0;
+  bottom: 35px;
+  z-index: 2;
+  max-width: 130px;
+  color: var(--terra);
+  font-family: "Fraunces", serif;
+  font-size: 1.05rem;
+  font-style: italic;
+  font-weight: 700;
+  transform: rotate(8deg);
+}
+
+.how-copy > p:not(.eyebrow) {
+  margin: 23px 0 0;
+  line-height: 1.7;
+}
+
+.steps {
+  display: grid;
+  gap: 23px;
+  margin: 34px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.steps li > span {
+  display: grid;
+  place-items: center;
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--paper);
+  font-size: .8rem;
+  font-weight: 900;
+}
+
+.steps h3 {
+  margin: 0 0 4px;
+  font-size: 1.22rem;
+}
+
+.steps p { margin: 0; font-size: .91rem; line-height: 1.55; }
+
+.split-heading {
+  display: grid;
+  gap: 22px;
+}
+
+.split-heading > p { margin: 0; }
+
+.tips-grid {
+  display: grid;
+  gap: 17px;
+  margin-top: 40px;
+}
+
+.tip-card {
+  position: relative;
+  min-height: 255px;
+  padding: 27px;
+  border: 2px solid var(--terra);
+  border-radius: 25px;
+  background: var(--paper);
+  box-shadow: 8px 9px 0 rgba(185, 79, 44, .17);
+}
+
+.tip-card-raised { background: var(--surface); transform: translateY(-7px) rotate(1deg); }
+.tip-symbol { color: var(--orange); font-size: 2.1rem; }
+.tip-card h3 { margin: 29px 0 10px; font-size: 1.65rem; }
+.tip-card p { margin: 0; line-height: 1.6; font-size: .93rem; }
+.tip-label {
+  position: absolute;
+  right: 22px;
+  top: 25px;
+  color: var(--terra);
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.gallery-section {
+  position: relative;
+}
+
+.gallery-heading { text-align: center; margin-inline: auto; }
+.gallery-heading > p:last-child { margin-inline: auto; }
+
+.jean-gallery { margin-top: 42px; }
+
+.jean-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.jean-gallery-item {
+  position: relative;
+  min-height: 260px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.jean-gallery-image {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.jean-gallery-caption {
+  padding: 15px 18px;
+  color: var(--text);
+  font-family: "Fraunces", serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.cta-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 430px;
+  margin-bottom: 78px;
+  padding: 48px 30px;
+  overflow: hidden;
+  border-radius: 35px;
+  background: var(--terra);
+  color: var(--paper);
+}
+
+.cta-banner::before {
+  content: "";
+  position: absolute;
+  inset: 25px;
+  border: 2px dashed rgba(255, 246, 232, .35);
+  border-radius: 28px;
+}
+
+.cta-copy { position: relative; z-index: 2; max-width: 650px; }
+.cta-copy .eyebrow { color: #ffd09c; }
+.cta-copy h2 { font-size: clamp(2.6rem, 8vw, 5.3rem); }
+.cta-copy h2 em { color: #ffc06b; }
+.cta-copy > p:not(.eyebrow) { max-width: 440px; margin: 24px 0; line-height: 1.65; }
+.button-light { background: var(--paper); color: var(--terra); box-shadow: 0 6px 0 #79321f; }
+
+.cta-decoration {
+  position: absolute;
+  right: -25px;
+  bottom: -30px;
+  width: 360px;
+  height: 300px;
+  border-radius: 50% 50% 45% 55%;
+  background: var(--orange);
+  transform: rotate(-16deg);
+}
+
+.cta-decoration::before,
+.cta-decoration::after {
+  content: "";
+  position: absolute;
+  border: 4px solid rgba(255, 246, 232, .3);
+  border-radius: 50%;
+}
+
+.cta-decoration::before { inset: 25px 105px 10px 110px; }
+.cta-decoration::after { inset: 15px 20px 10px 190px; }
+.cta-decoration span {
+  position: absolute;
+  top: -27px;
+  left: 47%;
+  width: 24px;
+  height: 45px;
+  border-radius: 60% 40% 50% 50%;
+  background: #819349;
+}
+
+.site-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
+
+.footer-main {
+  display: grid;
+  gap: 30px;
+  padding-block: 48px 35px;
+}
+
+.footer-brand { font-size: 1.65rem; }
+.footer-main p { max-width: 250px; margin: 12px 0 0; font-size: .9rem; line-height: 1.6; }
+
+.footer-links { display: grid; gap: 11px; font-size: .9rem; font-weight: 800; }
+.footer-mark { color: var(--orange); font-family: "Fraunces", serif; font-size: 2.3rem; line-height: .75; }
+.footer-mark span { color: var(--terra); font-size: .8rem; font-style: italic; }
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 17px;
+  border-top: 1px solid var(--line);
+  color: rgba(62, 40, 31, .67);
+  font-size: .76rem;
+}
+
+[data-jean-capability="gallery"]:empty::before {
+  content: "Galerie receptů se brzy naplní dýňovou inspirací.";
+  display: block;
+  padding: 45px 20px;
+  border: 2px dashed rgba(185, 79, 44, .35);
+  border-radius: 24px;
+  color: var(--terra);
+  text-align: center;
+  font-family: "Fraunces", serif;
+  font-size: 1.25rem;
+}
+
+.jean-blog-list { display: grid; gap: 20px; }
+.jean-blog-card { overflow: hidden; border-radius: 22px; background: var(--paper); box-shadow: var(--shadow); }
+.jean-blog-cover { display: block; width: 100%; height: 220px; object-fit: cover; }
+.jean-blog-body { padding: 22px; }
+.jean-blog-date { color: var(--terra); font-size: .78rem; font-weight: 900; }
+.jean-blog-title { margin: 8px 0; font-size: 1.5rem; }
+.jean-blog-excerpt, .jean-blog-full { line-height: 1.65; }
+.jean-blog-link { color: var(--orange); font-weight: 900; }
+.jean-blog-full { white-space: pre-wrap; margin-top: 15px; }
+
+.jean-menu-group {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+.jean-menu-category { margin: 0 0 15px; color: var(--terra); font-size: 1.5rem; }
+.jean-menu-list { display: grid; gap: 18px; margin: 0; padding: 0; list-style: none; }
+.jean-menu-row { display: flex; justify-content: space-between; gap: 20px; font-weight: 900; }
+.jean-menu-price { color: var(--orange); white-space: nowrap; }
+.jean-menu-description { margin: 5px 0 0; font-size: .9rem; opacity: .75; }
+
+.jean-hours-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.jean-hours-row { display: grid; grid-template-columns: 1fr auto; gap: 12px; padding: 11px 0; border-bottom: 1px dashed var(--line); }
+.jean-hours-day { font-weight: 900; }
+.jean-hours-time { color: var(--terra); font-weight: 800; }
+.jean-hours-row.is-closed, .jean-hours-closed { color: rgba(62,40,31,.55); }
+.jean-hours-note { grid-column: 1 / -1; margin: 0; font-size: .82rem; }
+
+.jean-announcement { padding: 17px 20px; border-radius: 16px; border-left: 6px solid var(--orange); background: var(--surface); }
+.jean-announcement.is-warning { border-color: var(--terra); }
+.jean-announcement.is-success { border-color: #71863c; }
+.jean-announcement-text { margin: 0; font-weight: 800; }
+.jean-announcement-link { display: inline-block; margin-top: 8px; color: var(--terra); font-weight: 900; }
+
+.jean-occupancy-title { font-family: "Fraunces", serif; font-size: 1.5rem; }
+.jean-occupancy-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 7px; padding: 0; list-style: none; }
+.jean-occupancy-day, .jean-occupancy-pad { min-height: 38px; border-radius: 9px; }
+.jean-occupancy-day { display: grid; place-items: center; background: var(--surface); font-size: .8rem; font-weight: 800; }
+.jean-occupancy-day.is-booked { background: rgba(185,79,44,.3); }
+.jean-occupancy-day.is-free { background: rgba(113,134,60,.28); }
+.jean-occupancy-legend { display: flex; gap: 18px; font-size: .8rem; }
+.jean-occupancy-key::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 3px; background: rgba(185,79,44,.3); }
+.jean-occupancy-key.is-free::before { background: rgba(113,134,60,.28); }
+
+@media (min-width: 640px) {
+  .site-header { padding-inline: 34px; }
+  .site-nav { display: flex; }
+  .header-cta { margin-left: 0; }
+  .hero { padding-top: 92px; }
+  .feature-grid, .tips-grid { grid-template-columns: repeat(3, 1fr); }
+  .jean-gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .jean-gallery-item:nth-child(3n) { transform: translateY(25px); }
+  .footer-main { grid-template-columns: 1.5fr 1fr auto; align-items: start; }
+}
+
+@media (min-width: 900px) {
+  .section-shell { width: min(1160px, calc(100% - 80px)); }
+  .hero { grid-template-columns: 1.02fr .98fr; align-items: center; min-height: 650px; padding-block: 90px; }
+  .hero-art { min-height: 500px; }
+  .hero-image-wrap {
+    top: 55px;
+    right: 0;
+    z-index: 1;
+    width: 86%;
+    height: 390px;
+  }
+  .pumpkin-large {
+    bottom: 24px;
+    left: 0;
+    z-index: 2;
+    width: 175px;
+    height: 130px;
+  }
+  .hero-sticker {
+    right: 0;
+    bottom: 30px;
+    z-index: 2;
+    width: 105px;
+    height: 105px;
+  }
+  .how-layout { grid-template-columns: .9fr 1.1fr; }
+  .how-visual { min-height: 530px; }
+  .how-visual img { inset: 35px 28px 25px 35px; width: calc(100% - 63px); height: calc(100% - 60px); }
+  .split-heading { grid-template-columns: 1fr .7fr; align-items: end; }
+  .cta-banner { padding: 70px 76px; }
+  .cta-decoration { right: 55px; bottom: -55px; width: 470px; height: 390px; }
+}
+
+@media (min-width: 1100px) {
+  .site-header { padding-inline: max(34px, calc((100vw - 1160px) / 2)); }
+}
+</style>
+</head>
+<body>
+<div class="pumpkin-site">
+  <header class="site-header">
+    <a class="brand" href="#top" data-jean-slot="header.logo">Hokaido doma</a>
+    <nav class="site-nav" data-jean-nav aria-label="Hlavní navigace">
+      <a href="#inspirace" data-jean-slot="header.nav.inspiration">Inspirace</a>
+      <a href="#postup" data-jean-slot="header.nav.guide">Jak na to</a>
+      <a href="#tipy" data-jean-slot="header.nav.tips">Tipy</a>
+      <a href="#recepty" data-jean-slot="header.nav.recipes">Recepty</a>
+    </nav>
+    <a class="header-cta" href="#recepty" data-jean-slot="header.cta">Chci recept</a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow" data-jean-slot="hero.eyebrow">Podzimní zápisník Dýňové parťačky</p>
+        <h1 data-jean-slot="hero.headline">Podzim chutná jako <em data-jean-slot="auto.1">hokkaido</em></h1>
+        <p class="hero-text" data-jean-slot="hero.subline">Přátelský magazín plný receptů, triků a inspirace pro každého, kdo chce vzít dýni do kuchyně bez zbytečných obav.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#recepty" data-jean-slot="hero.primary_cta">Objevit recepty</a>
+          <a class="button button-secondary" href="#postup" data-jean-slot="hero.secondary_cta">Začít od začátku <span data-jean-slot="auto.2">↘</span></a>
+        </div>
+        <div class="hero-note">
+          <span class="doodle-star" data-jean-slot="auto.3">✦</span>
+          <span data-jean-slot="hero.note">Dýně, která zvládne polévku, plech i sladkou tečku.</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-wrap">
+          <img alt="Podzimní jídlo s dýní" data-jean-slot="hero.image" src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1600&h=900&q=80">
+        </div>
+        <div class="pumpkin pumpkin-large" aria-hidden="true"><i></i><b></b><span></span></div>
+        <div class="hero-sticker" data-jean-slot="hero.sticker">Dýňová<br><strong data-jean-slot="auto.4">pohoda</strong></div>
+      </div>
+    </section>
+
+    <section class="features section-shell" id="inspirace">
+      <div class="section-heading">
+        <p class="eyebrow" data-jean-slot="features.eyebrow">Jedna dýně, spousta nálad</p>
+        <h2 data-jean-slot="features.heading">Co všechno umí <span data-jean-slot="auto.5">hokkaido</span>?</h2>
+        <p data-jean-slot="features.intro">Nemusíš být kuchařský dobrodruh. Stačí začít jedním nápadem a nechat dýni ukázat, co v ní je.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-card-orange">
+          <div class="feature-icon">☼</div>
+          <p class="card-number" data-jean-slot="auto.6">01</p>
+          <h3 data-jean-slot="features.1.title">Do krémové polévky</h3>
+          <p data-jean-slot="features.1.text">Upeč ji, rozmixuj a přidej špetku muškátového oříšku. Sametová večeře je na světě.</p>
+          <a href="#recepty" data-jean-slot="features.1.link">Chci zahřát <span data-jean-slot="auto.7">↗</span></a>
+        </article>
+        <article class="feature-card feature-card-cream">
+          <div class="feature-icon">◒</div>
+          <p class="card-number" data-jean-slot="auto.8">02</p>
+          <h3 data-jean-slot="features.2.title">Na plech k večeři</h3>
+          <p data-jean-slot="features.2.text">Kousky hokkaida si rozumí s bylinkami, česnekem i sýrem. Minimum práce, maximum vůně.</p>
+          <a href="#recepty" data-jean-slot="features.2.link">Chci upéct <span data-jean-slot="auto.9">↗</span></a>
+        </article>
+        <article class="feature-card feature-card-terra">
+          <div class="feature-icon">✿</div>
+          <p class="card-number" data-jean-slot="auto.10">03</p>
+          <h3 data-jean-slot="features.3.title">I nasladko</h3>
+          <p data-jean-slot="features.3.text">Dýňové pyré promění koláč, lívance i kaši v podzimní radost bez složitostí.</p>
+          <a href="#recepty" data-jean-slot="features.3.link">Chci mlsat <span data-jean-slot="auto.11">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="how-section" id="postup">
+      <div class="section-shell how-layout">
+        <div class="how-visual">
+          <div class="shape shape-one"></div>
+          <div class="shape shape-two"></div>
+          <img alt="Příprava jídla v kuchyni" data-jean-slot="how_it_works.image" src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&h=700&q=80">
+          <span class="hand-note" data-jean-slot="how_it_works.note">Neboj, zvládneš to!</span>
+        </div>
+        <div class="how-copy">
+          <p class="eyebrow" data-jean-slot="how_it_works.eyebrow">První dýňové dobrodružství</p>
+          <h2 data-jean-slot="how_it_works.heading">Z celé dýně k <em data-jean-slot="auto.12">voňavému talíři</em></h2>
+          <p data-jean-slot="how_it_works.intro">Hokkaido má jednu velkou výhodu: slupku nemusíš loupat. Ušetříš čas, nervy i pár zbytečných zápasů s nožem.</p>
+          <ol class="steps">
+            <li><span data-jean-slot="auto.13">01</span><div><h3 data-jean-slot="how_it_works.1.title">Omyj a rozkroj</h3><p data-jean-slot="how_it_works.1.text">Dýni rozpul, vydlabej semínka a nakrájej ji na stejně velké kousky.</p></div></li>
+            <li><span data-jean-slot="auto.14">02</span><div><h3 data-jean-slot="how_it_works.2.title">Ochutnej kořením</h3><p data-jean-slot="how_it_works.2.text">Olej, sůl, pepř a oblíbené bylinky udělají většinu práce za tebe.</p></div></li>
+            <li><span data-jean-slot="auto.15">03</span><div><h3 data-jean-slot="how_it_works.3.title">Upeč nebo uvař</h3><p data-jean-slot="how_it_works.3.text">Za chvíli máš měkký základ pro polévku, pyré, omáčku nebo plech plný dobroty.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="tips-section section-shell" id="tipy">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="eyebrow" data-jean-slot="content_group.eyebrow">Malé triky, velký rozdíl</p>
+          <h2 data-jean-slot="content_group.heading">Dýňová parťačka <span data-jean-slot="auto.16">radí</span></h2>
+        </div>
+        <p data-jean-slot="content_group.intro">Tři praktické taháky, které se hodí mít po ruce pokaždé, když přineseš oranžový poklad domů.</p>
+      </div>
+      <div class="tips-grid">
+        <article class="tip-card">
+          <span class="tip-symbol" data-jean-slot="auto.17">⌂</span>
+          <h3 data-jean-slot="content_group.1.title">Jak vybrat</h3>
+          <p data-jean-slot="content_group.1.text">Hledej pevnou dýni s hladkou slupkou, sytou barvou a suchou stopkou. Měla by působit těžší, než vypadá.</p>
+          <span class="tip-label" data-jean-slot="content_group.1.label">Výběr</span>
+        </article>
+        <article class="tip-card tip-card-raised">
+          <span class="tip-symbol" data-jean-slot="auto.18">◷</span>
+          <h3 data-jean-slot="content_group.2.title">Jak skladovat</h3>
+          <p data-jean-slot="content_group.2.text">Celou dýni nech v suchu a chladu. Nakrojenou schovej do lednice a spotřebuj během několika dnů.</p>
+          <span class="tip-label" data-jean-slot="content_group.2.label">Skladování</span>
+        </article>
+        <article class="tip-card">
+          <span class="tip-symbol" data-jean-slot="auto.19">✦</span>
+          <h3 data-jean-slot="content_group.3.title">Jak připravit</h3>
+          <p data-jean-slot="content_group.3.text">Slupku klidně nech. Semínka můžeš opéct nasucho a použít jako křupavou tečku na hotové jídlo.</p>
+          <span class="tip-label" data-jean-slot="content_group.3.label">Příprava</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section section-shell" id="recepty">
+      <div class="section-heading gallery-heading">
+        <p class="eyebrow" data-jean-slot="gallery.eyebrow">Zápisník chutí</p>
+        <h2 data-jean-slot="gallery.heading">Inspirace, která <em data-jean-slot="auto.20">voní z trouby</em></h2>
+        <p data-jean-slot="gallery.intro">Prohlédni si nápady, ke kterým se budeš chtít vracet, až začne venku padat listí.</p>
+      </div>
+      <div class="jean-gallery" data-jean-capability="gallery" data-jean-label="Galerie — fotky se načtou z obsahu webu"></div>
+    </section>
+
+    <section class="cta-banner section-shell">
+      <div class="cta-decoration" aria-hidden="true"><span></span><i></i><b></b></div>
+      <div class="cta-copy">
+        <p class="eyebrow" data-jean-slot="cta_banner.eyebrow">Tak co bude dnes?</p>
+        <h2 data-jean-slot="cta_banner.heading">Vyber si recept a pusť <em data-jean-slot="auto.21">podzim domů.</em></h2>
+        <p data-jean-slot="cta_banner.text">Dýňová parťačka už má rozehřátou troubu. Teď je řada na tobě.</p>
+        <a class="button button-light" href="#recepty" data-jean-slot="cta_banner.cta">Prolistovat recepty <span data-jean-slot="auto.22">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main section-shell">
+      <div>
+        <a class="brand footer-brand" href="#top" data-jean-slot="footer.logo">Hokaido doma</a>
+        <p data-jean-slot="footer.text">Malý podzimní magazín pro velké dýňové chutě.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#inspirace" data-jean-slot="footer.link.inspiration">Inspirace</a>
+        <a href="#postup" data-jean-slot="footer.link.guide">Jak na to</a>
+        <a href="#tipy" data-jean-slot="footer.link.tips">Tipy</a>
+        <a href="#recepty" data-jean-slot="footer.link.recipes">Recepty</a>
+      </div>
+      <div class="footer-mark" data-jean-slot="footer.mark">✦<br><span data-jean-slot="auto.23">vař s radostí</span></div>
+    </div>
+    <div class="footer-bottom section-shell">
+      <span data-jean-slot="footer.copyright">Hokaido doma · podzimní inspirace</span>
+      <span data-jean-slot="footer.note">Uvař si něco krásného.</span>
+    </div>
+  </footer>
+</div>
+<script>
+(function () {
+  "use strict";
+  var CFG = {"apiUrl":"https://jeanai.onrender.com","siteId":"9f59c36b-7a16-4feb-a402-2d961bab833c","forms":{"contact_form":null,"waitlist":null,"newsletter_signup":false,"reservation":null},"widgets":["gallery"],"slotMinutes":60,"resourceTimezone":"","preview":false,"copy":{"submitting":"Odesílám…","success":"Děkujeme! Ozveme se co nejdřív.","successReservation":"Rezervace přijata. Potvrzení jsme poslali na e-mail.","errorDateRequired":"Vyberte prosím datum a čas.","errorFullyBooked":"Tenhle termín je bohužel obsazený. Zkuste jiný.","successNewsletter":"Hotovo — odběr potvrzen.","alreadySubscribed":"Tuhle adresu už v seznamu máme.","errorEmailRequired":"Vyplňte prosím e-mail.","errorEmailInvalid":"Zkontrolujte prosím tvar e-mailu.","errorRequired":"Vyplňte prosím všechna pole.","errorGeneric":"Odeslání se nepodařilo. Zkuste to prosím znovu.","errorNetwork":"Nepodařilo se spojit se serverem. Zkuste to prosím znovu.","previewNotice":"Náhled: na živém webu se formulář opravdu odešle.","errorsByCode":{"runtime_inactive":"Interaktivní funkce tohoto webu jsou dočasně pozastavené.","service_unavailable":"Služba je dočasně nedostupná. Zkuste to prosím za chvíli.","newsletter_unavailable":"Přihlášení k odběru je dočasně nedostupné. Zkuste to prosím později.","reservations_unavailable":"Rezervace jsou dočasně nedostupné. Zkuste to prosím později.","waitlist_unavailable":"Pořadník je dočasně nedostupný. Zkuste to prosím později.","rate_limited":"Zkoušíte to příliš často. Počkejte prosím chvíli a zkuste to znovu.","form_daily_limit":"Formulář dnes přijal maximální počet zpráv. Zkuste to prosím zítra.","slot_unavailable":"Zvolený termín je plně obsazen. Vyberte prosím jiný termín.","outside_schedule":"Zvolený čas je mimo otevírací dobu. Vyberte prosím jiný termín.","blackout_period":"V tomto období nepřijímáme rezervace. Vyberte prosím jiný termín.","resource_not_bookable":"Tato položka právě nepřijímá rezervace.","reservation_window_invalid":"Zvolený termín nelze rezervovat. Zkontrolujte prosím datum a čas.","email_required":"Vyplňte prosím e-mailovou adresu.","email_invalid":"Zadejte prosím platnou e-mailovou adresu.","turnstile_missing":"Nepodařilo se ověřit, že nejste robot. Načtěte prosím stránku znovu.","turnstile_failed":"Ověření se nezdařilo. Zkuste to prosím znovu.","not_found":"Tuto stránku se nepodařilo najít.","form_not_found":"Tento formulář už není dostupný.","resource_not_found":"Tato položka už není dostupná.","reservation_not_found":"Rezervaci se nepodařilo najít. Zkontrolujte prosím odkaz z potvrzovacího e-mailu.","reservation_not_cancellable":"Tuto rezervaci už nelze zrušit. Ozvěte se nám prosím přímo.","confirmation_invalid":"Tento potvrzovací odkaz už neplatí.","confirmation_expired":"Platnost potvrzovacího odkazu vypršela. Přihlaste se prosím k odběru znovu.","submission_failed":"Zprávu se nepodařilo odeslat. Zkuste to prosím znovu.","spam_protection_unsupported":"Formulář je dočasně mimo provoz. Zkuste to prosím později.","invalid_request":"Odeslaná data nejsou úplná. Zkontrolujte prosím formulář a zkuste to znovu."}}};
+
+function jeanTzOffsetMs(ts, timeZone) {
+  // NOTE: no backticks and no dollar-brace anywhere inside these two function
+  // bodies. Their source is inlined into a template literal by both
+  // generators, so one backtick in a comment ends the emitted script. A test
+  // asserts it, because this is not the kind of thing anyone spots in review.
+  try {
+    var dtf = new Intl.DateTimeFormat('en-US', {
+      timeZone: timeZone, hour12: false,
+      year: 'numeric', month: '2-digit', day: '2-digit',
+      hour: '2-digit', minute: '2-digit', second: '2-digit',
+    });
+    var parts = {};
+    var list = dtf.formatToParts(new Date(ts));
+    for (var i = 0; i < list.length; i += 1) parts[list[i].type] = list[i].value;
+    // hour12:false yields "24" for midnight in some engines; 24 % 24 = 0 and
+    // the date fields are already the next day, so this is the whole fix.
+    var asUtc = Date.UTC(
+      Number(parts.year), Number(parts.month) - 1, Number(parts.day),
+      Number(parts.hour) % 24, Number(parts.minute), Number(parts.second)
+    );
+    return asUtc - ts;
+  } catch (e) {
+    return 0;
+  }
+}
+
+function jeanZonedWallClockToUtc(local, timeZone) {
+  // Shape-checked rather than handed to Date.parse, which is lenient enough to
+  // accept fragments: Date.parse(':00Z') is a number in V8, so a blank date
+  // input would have produced a confident wrong instant instead of an error.
+  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(String(local || ''))) return new Date(NaN);
+  var naive = Date.parse(local + ':00Z');
+  if (isNaN(naive)) return new Date(NaN);
+  if (!timeZone) return new Date(local + ':00');
+  var offset = jeanTzOffsetMs(naive, timeZone);
+  var ts = naive - offset;
+  var corrected = jeanTzOffsetMs(ts, timeZone);
+  if (corrected !== offset) ts = naive - corrected;
+  return new Date(ts);
+}
+
+  function statusNode(form) {
+    // The registry declares a "status" slot for every free-markup capability, so
+    // a well-behaved page gives us somewhere to write. When the model forgot,
+    // create one rather than staying silent — an unreported failure is worse
+    // than an unstyled message.
+    var node = form.querySelector('[data-jean-slot="status"]');
+    if (!node) {
+      node = document.createElement("p");
+      node.setAttribute("data-jean-slot", "status");
+      node.style.marginTop = "0.75rem";
+      form.appendChild(node);
+    }
+    return node;
+  }
+
+  function say(form, text, tone) {
+    var node = statusNode(form);
+    node.textContent = text;
+    node.setAttribute("data-jean-status", tone);
+    node.setAttribute("role", tone === "error" ? "alert" : "status");
+  }
+
+  function fieldValue(form, names) {
+    for (var i = 0; i < names.length; i += 1) {
+      var el = form.querySelector('[name="' + names[i] + '"]');
+      if (el && typeof el.value === "string" && el.value.trim()) return el.value.trim();
+    }
+    // Fall back to input type when the model named its fields something else —
+    // it writes the markup freely, so "email" may be "vas-email".
+    if (names.indexOf("email") !== -1) {
+      var byType = form.querySelector('input[type="email"]');
+      if (byType && byType.value.trim()) return byType.value.trim();
+    }
+    if (names.indexOf("message") !== -1) {
+      var area = form.querySelector("textarea");
+      if (area && area.value.trim()) return area.value.trim();
+    }
+    return "";
+  }
+
+  /**
+   * What a failed write SAYS (F84).
+   *
+   * Reads the errorCode the API returns beside its English error string, and
+   * never prints the English. An unknown or missing code falls back to the
+   * generic Czech sentence — a code on the page would be the same failure in a
+   * new alphabet.
+   *
+   * (No backticks in this file's generated section: it is a template literal,
+   * and one backtick in a comment ends the script.)
+   */
+  function errorText(result) {
+    var code = result && result.data ? result.data.errorCode : null;
+    return (code && CFG.copy.errorsByCode[code]) || CFG.copy.errorGeneric;
+  }
+
+  function looksLikeEmail(value) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+  }
+
+  function lock(form, busy) {
+    var btn = form.querySelector('button[type="submit"], input[type="submit"], button:not([type])');
+    if (btn) btn.disabled = busy;
+    form.setAttribute("data-jean-busy", busy ? "1" : "0");
+  }
+
+  async function post(url, body) {
+    var res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    var data = null;
+    try { data = await res.json(); } catch (e) { data = null; }
+    return { ok: res.ok, status: res.status, data: data || {} };
+  }
+
+  function newIdemKey() {
+    if (window.crypto && typeof window.crypto.randomUUID === "function") return window.crypto.randomUUID();
+    return "rsv_" + Date.now() + "_" + Math.random().toString(16).slice(2, 10);
+  }
+
+  function bindForm(form, kind) {
+    if (form.getAttribute("data-jean-bound") === "1") return;
+    form.setAttribute("data-jean-bound", "1");
+    // The sanitizer already removes any action the model wrote; belt and braces.
+    form.removeAttribute("action");
+
+    // One key per form, not per attempt (F80). Minting inside the handler makes
+    // every press a new key, which is precisely the case the server's UNIQUE
+    // column exists to catch: the request times out, the visitor presses again,
+    // and two confirmed reservations come back. Re-minted only after a booking
+    // actually succeeds, so a second, genuinely different reservation from the
+    // same visitor is not swallowed as a replay.
+    var idemKey = newIdemKey();
+
+    form.addEventListener("submit", async function (event) {
+      event.preventDefault();
+
+      // A honeypot the model never sees: bots fill every field, people do not.
+      var hp = form.querySelector('[name="_hp"]');
+      if (hp && hp.value) return;
+
+      var email = fieldValue(form, ["email", "e-mail", "mail"]);
+      if (!email) { say(form, CFG.copy.errorEmailRequired, "error"); return; }
+      if (!looksLikeEmail(email)) { say(form, CFG.copy.errorEmailInvalid, "error"); return; }
+
+      if (CFG.preview) {
+        // Editing a site must not send real mail to the owner's inbox, and a
+        // blob-origin preview cannot reach the public API anyway. Say so rather
+        // than failing in a way that reads as "the form is broken".
+        say(form, CFG.copy.previewNotice, "info");
+        return;
+      }
+
+      lock(form, true);
+      say(form, CFG.copy.submitting, "pending");
+
+      try {
+        var result;
+        if (kind === "reservation") {
+          // The visitor picks a start; the slot length comes from the owner's
+          // resource config, not from anything the page could get wrong.
+          var date = fieldValue(form, ["date", "datum"]) || (form.querySelector('input[type="date"]') || {}).value || "";
+          var time = fieldValue(form, ["time", "cas", "čas"]) || (form.querySelector('input[type="time"]') || {}).value || "";
+          if (!date || !time) { say(form, CFG.copy.errorDateRequired, "error"); lock(form, false); return; }
+
+          // F99: the picked date and time are a wall clock at the BUSINESS.
+          // Parsing them with new Date() used the visitor's zone, so a guest on
+          // a foreign phone booked an hour off.
+          var start = jeanZonedWallClockToUtc(date + "T" + time, CFG.resourceTimezone);
+          if (isNaN(start.getTime())) { say(form, CFG.copy.errorDateRequired, "error"); lock(form, false); return; }
+          var end = new Date(start.getTime() + CFG.slotMinutes * 60 * 1000);
+          var party = parseInt(fieldValue(form, ["party", "pocet", "počet", "osoby"]), 10);
+
+          result = await post(CFG.apiUrl + "/v1/public/reservations", {
+            resource_id: CFG.forms.reservation,
+            start_at: start.toISOString(),
+            end_at: end.toISOString(),
+            party_size: isNaN(party) || party < 1 ? 1 : party,
+            reserver_name: fieldValue(form, ["name", "jmeno", "jméno"]),
+            reserver_email: email,
+            // Two clicks on a slow connection must not book the table twice.
+            idempotency_key: idemKey,
+          });
+          if (result.ok) {
+            idemKey = newIdemKey();
+            say(form, CFG.copy.successReservation, "success");
+            form.reset();
+          } else {
+            // 409 is the one failure a visitor can act on: pick another time.
+            say(form, result.status === 409 ? CFG.copy.errorFullyBooked : errorText(result), "error");
+          }
+        } else if (kind === "newsletter_signup") {
+          result = await post(CFG.apiUrl + "/v1/public/newsletter/subscribe", {
+            email: email,
+            source: "website",
+            site_id: CFG.siteId,
+          });
+          if (result.ok) {
+            say(form, result.data.status === "already_subscribed" ? CFG.copy.alreadySubscribed : CFG.copy.successNewsletter, "success");
+            form.reset();
+          } else {
+            say(form, errorText(result), "error");
+          }
+        } else {
+          var formId = CFG.forms[kind];
+          var name = fieldValue(form, ["name", "jmeno", "jméno"]);
+          var message = fieldValue(form, ["message", "zprava", "zpráva", "text"]);
+          if (kind === "contact_form" && !message) { say(form, CFG.copy.errorRequired, "error"); lock(form, false); return; }
+
+          result = await post(CFG.apiUrl + "/v1/public/forms/" + formId + "/submit", {
+            fields: { name: name, email: email, message: message },
+            _hp: "",
+          });
+          if (result.ok) {
+            say(form, CFG.copy.success, "success");
+            form.reset();
+          } else {
+            say(form, errorText(result), "error");
+          }
+        }
+      } catch (err) {
+        say(form, CFG.copy.errorNetwork, "error");
+      } finally {
+        lock(form, false);
+      }
+    });
+  }
+
+  function bindAll() {
+    Object.keys(CFG.forms).forEach(function (kind) {
+      if (!CFG.forms[kind]) return;
+      var nodes = document.querySelectorAll('[data-jean-capability="' + kind + '"]');
+      for (var i = 0; i < nodes.length; i += 1) {
+        // The attribute may sit on the form or on a wrapper around it — the
+        // model writes the markup, so accept both rather than demanding one.
+        var form = nodes[i].tagName === "FORM" ? nodes[i] : nodes[i].querySelector("form");
+        if (form) bindForm(form, kind);
+      }
+    });
+  }
+
+  /**
+   * Refresh the content widgets from the API.
+   *
+   * The markup arrives already RENDERED by the server, from the same function
+   * the deploy bakes with — so the class skeleton the site's CSS was written
+   * against cannot drift, and this script needs no idea what a menu looks like.
+   *
+   * Every failure path keeps the baked markup. That is the whole safety model:
+   * the page is already correct as shipped, and this only ever brings it
+   * forward. An API outage must never blank a gallery.
+   */
+  function refreshWidgets() {
+    CFG.widgets.forEach(function (capability) {
+      var nodes = document.querySelectorAll('[data-jean-capability="' + capability + '"]');
+      if (nodes.length === 0) return;
+
+      fetch(CFG.apiUrl + "/v1/public/site-widget/" + encodeURIComponent(CFG.siteId) + "/" + encodeURIComponent(capability))
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (data) {
+          if (!data || typeof data.html !== "string") return;
+          // An empty answer means the owner has published nothing yet. Leaving
+          // the baked markup alone is right either way: if it is also empty the
+          // placeholder stays, and if content was just deleted the next deploy
+          // settles it. Blanking a live section from a background fetch is a
+          // worse failure than being one deploy stale.
+          if (!data.html) return;
+          for (var i = 0; i < nodes.length; i += 1) nodes[i].innerHTML = data.html;
+        })
+        .catch(function () { /* keep what was baked */ });
+    });
+  }
+
+  function start() {
+    bindAll();
+    refreshWidgets();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
+  }
+})();
+</script>
+</body>
+</html>
