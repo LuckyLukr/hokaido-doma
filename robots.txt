@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://hokaido-doma.netlify.app/sitemap.xml

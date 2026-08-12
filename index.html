@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Hokaido doma</title>
 <meta name="description" content="Světlý podzimní online magazín o dýni hokkaido, vedený přátelskou průvodkyní Dýňovou parťačkou, teď v odvážnějším a hravějším podání. Pozadí hero sekce i dalších bloků ožije výraznějšími organickými tvary a dekorativními dýňovými siluetami, které vytvoří pocit pohybu a radosti hned od prvního scroll" />
+<meta property="og:title" content="Hokaido doma" />
+<meta property="og:description" content="Světlý podzimní online magazín o dýni hokkaido, vedený přátelskou průvodkyní Dýňovou parťačkou, teď v odvážnějším a hravějším podání. Pozadí hero sekce i dalších bloků ožije výraznějšími organickými tvary a dekorativními dýňovými siluetami, které vytvoří pocit pohybu a radosti hned od prvního scroll" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="cs" />
+<meta property="og:url" content="https://hokaido-doma.netlify.app" />
+<meta property="og:image" content="https://hokaido-doma.netlify.app/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Hokaido doma" />
+<meta name="twitter:description" content="Světlý podzimní online magazín o dýni hokkaido, vedený přátelskou průvodkyní Dýňovou parťačkou, teď v odvážnějším a hravějším podání. Pozadí hero sekce i dalších bloků ožije výraznějšími organickými tvary a dekorativními dýňovými siluetami, které vytvoří pocit pohybu a radosti hned od prvního scroll" />
+<meta name="twitter:image" content="https://hokaido-doma.netlify.app/og-image.jpg" />
+<link rel="canonical" href="https://hokaido-doma.netlify.app" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Hokaido doma","url":"https://hokaido-doma.netlify.app"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600;700;800&family=Nunito+Sans:wght@300;400;500;600;700;800&display=swap" />
@@ -161,7 +173,8 @@ a { color: inherit; text-decoration: none; }
 
 .hero h1,
 h2,
-h3 {
+h3,
+h4 {
   font-family: "Fraunces", serif;
 }
 
@@ -203,9 +216,7 @@ h2 em { color: var(--orange); font-style: italic; }
   transition: transform .2s ease, box-shadow .2s ease;
 }
 
-.button:hover {
-  transform: translateY(-3px);
-}
+.button:hover { transform: translateY(-3px); }
 
 .button-primary {
   background: var(--orange);
@@ -578,9 +589,7 @@ h2 em { color: var(--orange); font-style: italic; }
   text-transform: uppercase;
 }
 
-.gallery-section {
-  position: relative;
-}
+.gallery-section { position: relative; }
 
 .gallery-heading { text-align: center; margin-inline: auto; }
 .gallery-heading > p:last-child { margin-inline: auto; }
@@ -616,6 +625,98 @@ h2 em { color: var(--orange); font-style: italic; }
   font-family: "Fraunces", serif;
   font-size: 1.1rem;
   font-weight: 700;
+}
+
+.recipe-card {
+  position: relative;
+  margin-top: 42px;
+  padding: 30px;
+  overflow: hidden;
+  border: 2px solid rgba(185, 79, 44, .2);
+  border-radius: 30px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.recipe-card::before {
+  content: "";
+  position: absolute;
+  top: -80px;
+  right: -55px;
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  background: var(--peach);
+  opacity: .24;
+}
+
+.recipe-card-heading,
+.recipe-card-content,
+.recipe-tip { position: relative; z-index: 1; }
+
+.recipe-card-heading {
+  max-width: 780px;
+}
+
+.recipe-card-heading h3 {
+  margin: 0;
+  color: var(--terra);
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  letter-spacing: -.055em;
+  line-height: .98;
+}
+
+.recipe-card-heading p:last-child {
+  max-width: 680px;
+  margin: 18px 0 0;
+  line-height: 1.7;
+}
+
+.recipe-card-content {
+  display: grid;
+  gap: 30px;
+  margin-top: 32px;
+}
+
+.recipe-card h4 {
+  margin: 0 0 15px;
+  color: var(--orange);
+  font-size: 1.65rem;
+}
+
+.recipe-ingredients,
+.recipe-method {
+  margin: 0;
+  padding-left: 21px;
+}
+
+.recipe-ingredients {
+  display: grid;
+  gap: 9px;
+  line-height: 1.45;
+}
+
+.recipe-method {
+  display: grid;
+  gap: 13px;
+  line-height: 1.6;
+}
+
+.recipe-tip {
+  display: grid;
+  gap: 8px;
+  margin-top: 32px;
+  padding: 19px 21px;
+  border-radius: 18px;
+  background: var(--surface);
+  border-left: 6px solid var(--orange);
+  line-height: 1.6;
+}
+
+.recipe-tip strong {
+  color: var(--terra);
+  font-family: "Fraunces", serif;
+  font-size: 1.15rem;
 }
 
 .cta-banner {
@@ -769,6 +870,7 @@ h2 em { color: var(--orange); font-style: italic; }
   .feature-grid, .tips-grid { grid-template-columns: repeat(3, 1fr); }
   .jean-gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .jean-gallery-item:nth-child(3n) { transform: translateY(25px); }
+  .recipe-card-content { grid-template-columns: .85fr 1.15fr; }
   .footer-main { grid-template-columns: 1.5fr 1fr auto; align-items: start; }
 }
 
@@ -776,27 +878,9 @@ h2 em { color: var(--orange); font-style: italic; }
   .section-shell { width: min(1160px, calc(100% - 80px)); }
   .hero { grid-template-columns: 1.02fr .98fr; align-items: center; min-height: 650px; padding-block: 90px; }
   .hero-art { min-height: 500px; }
-  .hero-image-wrap {
-    top: 55px;
-    right: 0;
-    z-index: 1;
-    width: 86%;
-    height: 390px;
-  }
-  .pumpkin-large {
-    bottom: 24px;
-    left: 0;
-    z-index: 2;
-    width: 175px;
-    height: 130px;
-  }
-  .hero-sticker {
-    right: 0;
-    bottom: 30px;
-    z-index: 2;
-    width: 105px;
-    height: 105px;
-  }
+  .hero-image-wrap { top: 55px; right: 0; z-index: 1; width: 86%; height: 390px; }
+  .pumpkin-large { bottom: 24px; left: 0; z-index: 2; width: 175px; height: 130px; }
+  .hero-sticker { right: 0; bottom: 30px; z-index: 2; width: 105px; height: 105px; }
   .how-layout { grid-template-columns: .9fr 1.1fr; }
   .how-visual { min-height: 530px; }
   .how-visual img { inset: 35px 28px 25px 35px; width: calc(100% - 63px); height: calc(100% - 60px); }
@@ -935,16 +1019,59 @@ h2 em { color: var(--orange); font-style: italic; }
         <h2 data-jean-slot="gallery.heading">Inspirace, která <em data-jean-slot="auto.20">voní z trouby</em></h2>
         <p data-jean-slot="gallery.intro">Prohlédni si nápady, ke kterým se budeš chtít vracet, až začne venku padat listí.</p>
       </div>
+
       <div class="jean-gallery" data-jean-capability="gallery" data-jean-label="Galerie — fotky se načtou z obsahu webu"></div>
+
+      <article class="recipe-card" data-jean-slot="recipes.1">
+        <div class="recipe-card-heading">
+          <p class="eyebrow" data-jean-slot="recipes.1.eyebrow">Recept Dýňové parťačky</p>
+          <h3 data-jean-slot="recipes.1.title">Krémová hokkaido polévka</h3>
+          <p data-jean-slot="recipes.1.intro">Voňavá, sametově hladká a hotová raz dva. Hokkaido polévka je ideální na podzimní dny, ale chutná skvěle kdykoliv během roku.</p>
+        </div>
+
+        <div class="recipe-card-content">
+          <div>
+            <h4 data-jean-slot="recipes.1.ingredients.heading">Suroviny</h4>
+            <ul class="recipe-ingredients">
+              <li data-jean-slot="recipes.1.ingredients.1">1 menší dýně hokkaido</li>
+              <li data-jean-slot="recipes.1.ingredients.2">1 cibule</li>
+              <li data-jean-slot="recipes.1.ingredients.3">2 stroužky česneku</li>
+              <li data-jean-slot="recipes.1.ingredients.4">1 lžíce oleje nebo másla</li>
+              <li data-jean-slot="recipes.1.ingredients.5">přibližně 750 ml zeleninového vývaru</li>
+              <li data-jean-slot="recipes.1.ingredients.6">100 ml smetany ke šlehání nebo kokosového mléka</li>
+              <li data-jean-slot="recipes.1.ingredients.7">½ lžičky mletého římského kmínu</li>
+              <li data-jean-slot="recipes.1.ingredients.8">sůl a pepř podle chuti</li>
+              <li data-jean-slot="recipes.1.ingredients.9">dýňová semínka na ozdobu</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 data-jean-slot="recipes.1.method.heading">Postup</h4>
+            <ol class="recipe-method">
+              <li data-jean-slot="recipes.1.method.1">Dýni omyj, rozkroj, vydlabej semínka a nakrájej ji na menší kousky. Hokkaido nemusíš loupat — slupka při vaření krásně změkne.</li>
+              <li data-jean-slot="recipes.1.method.2">V hrnci rozehřej olej nebo máslo a nech zesklovatět nakrájenou cibuli.</li>
+              <li data-jean-slot="recipes.1.method.3">Přidej česnek, krátce ho opeč a poté přisyp dýni. Vše několik minut restuj.</li>
+              <li data-jean-slot="recipes.1.method.4">Zalij zeleninovým vývarem a vař přibližně 20 minut, dokud dýně nezměkne.</li>
+              <li data-jean-slot="recipes.1.method.5">Polévku rozmixuj dohladka, vmíchej smetanu nebo kokosové mléko a dochuť solí, pepřem a římským kmínem.</li>
+              <li data-jean-slot="recipes.1.method.6">Podávej ozdobenou dýňovými semínky. Skvělá je také s kapkou dýňového oleje nebo s křupavými krutonky.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="recipe-tip" data-jean-slot="recipes.1.tip">
+          <strong data-jean-slot="auto.21">Tip Dýňové parťačky 🎃</strong>
+          <span data-jean-slot="auto.22">Pro výraznější chuť přidej kousek čerstvého zázvoru, špetku chilli nebo trochu kari koření. Pokud chceš hustší polévku, použij méně vývaru.</span>
+        </div>
+      </article>
     </section>
 
     <section class="cta-banner section-shell">
       <div class="cta-decoration" aria-hidden="true"><span></span><i></i><b></b></div>
       <div class="cta-copy">
         <p class="eyebrow" data-jean-slot="cta_banner.eyebrow">Tak co bude dnes?</p>
-        <h2 data-jean-slot="cta_banner.heading">Vyber si recept a pusť <em data-jean-slot="auto.21">podzim domů.</em></h2>
+        <h2 data-jean-slot="cta_banner.heading">Vyber si recept a pusť <em data-jean-slot="auto.23">podzim domů.</em></h2>
         <p data-jean-slot="cta_banner.text">Dýňová parťačka už má rozehřátou troubu. Teď je řada na tobě.</p>
-        <a class="button button-light" href="#recepty" data-jean-slot="cta_banner.cta">Prolistovat recepty <span data-jean-slot="auto.22">↗</span></a>
+        <a class="button button-light" href="#recepty" data-jean-slot="cta_banner.cta">Prolistovat recepty <span data-jean-slot="auto.24">↗</span></a>
       </div>
     </section>
   </main>
@@ -961,7 +1088,7 @@ h2 em { color: var(--orange); font-style: italic; }
         <a href="#tipy" data-jean-slot="footer.link.tips">Tipy</a>
         <a href="#recepty" data-jean-slot="footer.link.recipes">Recepty</a>
       </div>
-      <div class="footer-mark" data-jean-slot="footer.mark">✦<br><span data-jean-slot="auto.23">vař s radostí</span></div>
+      <div class="footer-mark" data-jean-slot="footer.mark">✦<br><span data-jean-slot="auto.25">vař s radostí</span></div>
     </div>
     <div class="footer-bottom section-shell">
       <span data-jean-slot="footer.copyright">Hokaido doma · podzimní inspirace</span>
@@ -972,7 +1099,7 @@ h2 em { color: var(--orange); font-style: italic; }
 <script>
 (function () {
   "use strict";
-  var CFG = {"apiUrl":"https://jeanai.onrender.com","siteId":"9f59c36b-7a16-4feb-a402-2d961bab833c","forms":{"contact_form":null,"waitlist":null,"newsletter_signup":false,"reservation":null},"widgets":["gallery"],"slotMinutes":60,"resourceTimezone":"","preview":false,"copy":{"submitting":"Odesílám…","success":"Děkujeme! Ozveme se co nejdřív.","successReservation":"Rezervace přijata. Potvrzení jsme poslali na e-mail.","errorDateRequired":"Vyberte prosím datum a čas.","errorFullyBooked":"Tenhle termín je bohužel obsazený. Zkuste jiný.","successNewsletter":"Hotovo — odběr potvrzen.","alreadySubscribed":"Tuhle adresu už v seznamu máme.","errorEmailRequired":"Vyplňte prosím e-mail.","errorEmailInvalid":"Zkontrolujte prosím tvar e-mailu.","errorRequired":"Vyplňte prosím všechna pole.","errorGeneric":"Odeslání se nepodařilo. Zkuste to prosím znovu.","errorNetwork":"Nepodařilo se spojit se serverem. Zkuste to prosím znovu.","previewNotice":"Náhled: na živém webu se formulář opravdu odešle.","errorsByCode":{"runtime_inactive":"Interaktivní funkce tohoto webu jsou dočasně pozastavené.","service_unavailable":"Služba je dočasně nedostupná. Zkuste to prosím za chvíli.","newsletter_unavailable":"Přihlášení k odběru je dočasně nedostupné. Zkuste to prosím později.","reservations_unavailable":"Rezervace jsou dočasně nedostupné. Zkuste to prosím později.","waitlist_unavailable":"Pořadník je dočasně nedostupný. Zkuste to prosím později.","rate_limited":"Zkoušíte to příliš často. Počkejte prosím chvíli a zkuste to znovu.","form_daily_limit":"Formulář dnes přijal maximální počet zpráv. Zkuste to prosím zítra.","slot_unavailable":"Zvolený termín je plně obsazen. Vyberte prosím jiný termín.","outside_schedule":"Zvolený čas je mimo otevírací dobu. Vyberte prosím jiný termín.","blackout_period":"V tomto období nepřijímáme rezervace. Vyberte prosím jiný termín.","resource_not_bookable":"Tato položka právě nepřijímá rezervace.","reservation_window_invalid":"Zvolený termín nelze rezervovat. Zkontrolujte prosím datum a čas.","email_required":"Vyplňte prosím e-mailovou adresu.","email_invalid":"Zadejte prosím platnou e-mailovou adresu.","turnstile_missing":"Nepodařilo se ověřit, že nejste robot. Načtěte prosím stránku znovu.","turnstile_failed":"Ověření se nezdařilo. Zkuste to prosím znovu.","not_found":"Tuto stránku se nepodařilo najít.","form_not_found":"Tento formulář už není dostupný.","resource_not_found":"Tato položka už není dostupná.","reservation_not_found":"Rezervaci se nepodařilo najít. Zkontrolujte prosím odkaz z potvrzovacího e-mailu.","reservation_not_cancellable":"Tuto rezervaci už nelze zrušit. Ozvěte se nám prosím přímo.","confirmation_invalid":"Tento potvrzovací odkaz už neplatí.","confirmation_expired":"Platnost potvrzovacího odkazu vypršela. Přihlaste se prosím k odběru znovu.","submission_failed":"Zprávu se nepodařilo odeslat. Zkuste to prosím znovu.","spam_protection_unsupported":"Formulář je dočasně mimo provoz. Zkuste to prosím později.","invalid_request":"Odeslaná data nejsou úplná. Zkontrolujte prosím formulář a zkuste to znovu."}}};
+  var CFG = {"apiUrl":"https://jeanai.onrender.com","siteId":"9f59c36b-7a16-4feb-a402-2d961bab833c","forms":{"contact_form":null,"waitlist":null,"newsletter_signup":false,"reservation":null},"widgets":["gallery"],"slotMinutes":60,"resourceTimezone":"","turnstile":null,"preview":false,"copy":{"submitting":"Odesílám…","success":"Děkujeme! Ozveme se co nejdřív.","successReservation":"Rezervace přijata. Potvrzení jsme poslali na e-mail.","errorDateRequired":"Vyberte prosím datum a čas.","errorFullyBooked":"Tenhle termín je bohužel obsazený. Zkuste jiný.","successNewsletter":"Hotovo — odběr potvrzen.","alreadySubscribed":"Tuhle adresu už v seznamu máme.","successWaitlist":"Přidáni na čekací listinu! Dáme Vám vědět, jakmile se uvolní místo.","errorEmailRequired":"Vyplňte prosím e-mail.","errorEmailInvalid":"Zkontrolujte prosím tvar e-mailu.","errorRequired":"Vyplňte prosím všechna pole.","errorGeneric":"Odeslání se nepodařilo. Zkuste to prosím znovu.","errorNetwork":"Nepodařilo se spojit se serverem. Zkuste to prosím znovu.","errorTurnstile":"Prosím dokončete bezpečnostní ověření.","previewNotice":"Náhled: na živém webu se formulář opravdu odešle.","errorsByCode":{"runtime_inactive":"Interaktivní funkce tohoto webu jsou dočasně pozastavené.","service_unavailable":"Služba je dočasně nedostupná. Zkuste to prosím za chvíli.","newsletter_unavailable":"Přihlášení k odběru je dočasně nedostupné. Zkuste to prosím později.","reservations_unavailable":"Rezervace jsou dočasně nedostupné. Zkuste to prosím později.","waitlist_unavailable":"Pořadník je dočasně nedostupný. Zkuste to prosím později.","rate_limited":"Zkoušíte to příliš často. Počkejte prosím chvíli a zkuste to znovu.","form_daily_limit":"Formulář dnes přijal maximální počet zpráv. Zkuste to prosím zítra.","slot_unavailable":"Zvolený termín je plně obsazen. Vyberte prosím jiný termín.","outside_schedule":"Zvolený čas je mimo otevírací dobu. Vyberte prosím jiný termín.","blackout_period":"V tomto období nepřijímáme rezervace. Vyberte prosím jiný termín.","resource_not_bookable":"Tato položka právě nepřijímá rezervace.","reservation_window_invalid":"Zvolený termín nelze rezervovat. Zkontrolujte prosím datum a čas.","email_required":"Vyplňte prosím e-mailovou adresu.","email_invalid":"Zadejte prosím platnou e-mailovou adresu.","turnstile_missing":"Nepodařilo se ověřit, že nejste robot. Načtěte prosím stránku znovu.","turnstile_failed":"Ověření se nezdařilo. Zkuste to prosím znovu.","not_found":"Tuto stránku se nepodařilo najít.","form_not_found":"Tento formulář už není dostupný.","resource_not_found":"Tato položka už není dostupná.","reservation_not_found":"Rezervaci se nepodařilo najít. Zkontrolujte prosím odkaz z potvrzovacího e-mailu.","reservation_not_cancellable":"Tuto rezervaci už nelze zrušit. Ozvěte se nám prosím přímo.","confirmation_invalid":"Tento potvrzovací odkaz už neplatí.","confirmation_expired":"Platnost potvrzovacího odkazu vypršela. Přihlaste se prosím k odběru znovu.","submission_failed":"Zprávu se nepodařilo odeslat. Zkuste to prosím znovu.","spam_protection_unsupported":"Formulář je dočasně mimo provoz. Zkuste to prosím později.","invalid_request":"Odeslaná data nejsou úplná. Zkontrolujte prosím formulář a zkuste to znovu."}}};
 
 function jeanTzOffsetMs(ts, timeZone) {
   // NOTE: no backticks and no dollar-brace anywhere inside these two function
@@ -1015,12 +1142,31 @@ function jeanZonedWallClockToUtc(local, timeZone) {
   return new Date(ts);
 }
 
+  /**
+   * The mount's scope for slots that live BESIDE the form (V3.4b): the nearest
+   * capability ancestor, or — when the capability attribute is on the form
+   * itself, as the spec renderer writes it — the form's parent. Never the form:
+   * a slot search scoped to the form would only ever find what is inside it.
+   */
+  function slotScope(form) {
+    var scope = (form.closest && form.closest('[data-jean-capability]')) || form.parentElement;
+    if (scope === form) scope = form.parentElement;
+    return scope && scope.querySelector ? scope : null;
+  }
+
   function statusNode(form) {
     // The registry declares a "status" slot for every free-markup capability, so
-    // a well-behaved page gives us somewhere to write. When the model forgot,
-    // create one rather than staying silent — an unreported failure is worse
-    // than an unstyled message.
+    // a well-behaved page gives us somewhere to write. The spec renderer puts
+    // the newsletter/waitlist slot BESIDE the form (where React's error line
+    // rendered), so the mount's scope is searched after the form itself. When
+    // the page has none, create one rather than staying silent — an unreported
+    // failure is worse than an unstyled message.
     var node = form.querySelector('[data-jean-slot="status"]');
+    if (!node) {
+      var scope = slotScope(form);
+      var outside = scope ? scope.querySelector('[data-jean-slot="status"]') : null;
+      if (outside && (!form.contains || !form.contains(outside))) node = outside;
+    }
     if (!node) {
       node = document.createElement("p");
       node.setAttribute("data-jean-slot", "status");
@@ -1033,8 +1179,56 @@ function jeanZonedWallClockToUtc(local, timeZone) {
   function say(form, text, tone) {
     var node = statusNode(form);
     node.textContent = text;
+    // A pre-rendered slot ships hidden so an empty line does not hold layout
+    // space; the first message is what reveals it.
+    node.hidden = false;
     node.setAttribute("data-jean-status", tone);
     node.setAttribute("role", tone === "error" ? "alert" : "status");
+  }
+
+  /**
+   * The page's own success panel, if it declared one (V3.1).
+   *
+   * Searched in the capability mount first, then the form's parent, because the
+   * panel is a SIBLING of the form — it has to be, since the form gets hidden.
+   * A panel written INSIDE the form is refused rather than used: revealing it
+   * and then hiding its container is a success message nobody can read, and
+   * that is a likelier mistake than it looks.
+   */
+  function successPanel(form) {
+    // Same scope rule as statusNode: when the capability attribute sits on the
+    // form itself, closest() answers the form, and a panel — which must be a
+    // SIBLING — could never be found. That was exactly the spec renderer's
+    // shape (V3.4b), and the fallback made it a silent downgrade to a status
+    // line rather than a failure.
+    var scope = slotScope(form);
+    if (!scope) return null;
+    var node = scope.querySelector('[data-jean-slot="success"]');
+    if (!node) return null;
+    if (form.contains && form.contains(node)) return null;
+    return node;
+  }
+
+  /**
+   * Finish a successful submit.
+   *
+   * With a declared panel: reveal it and hide the form — what the spec flow's
+   * bound forms do, and the reason F116 called the port not behaviour-
+   * preserving. Without one: exactly the old behaviour, a status line and a
+   * reset form, which is every site generated before this existed.
+   */
+  function succeed(form, text) {
+    form.reset();
+    var panel = successPanel(form);
+    if (!panel) { say(form, text, "success"); return; }
+    // The panel carries the page's OWN copy — revealing it must not overwrite
+    // what the model wrote there.
+    panel.hidden = false;
+    if (panel.style) panel.style.display = "";
+    panel.setAttribute("data-jean-status", "success");
+    panel.setAttribute("role", "status");
+    form.hidden = true;
+    if (form.style) form.style.display = "none";
   }
 
   function fieldValue(form, names) {
@@ -1081,6 +1275,45 @@ function jeanZonedWallClockToUtc(local, timeZone) {
     form.setAttribute("data-jean-busy", busy ? "1" : "0");
   }
 
+  /**
+   * Cloudflare Turnstile (V3.1), in the same shape the spec renderer uses:
+   * explicit render, one script tag for the whole page, token per form.
+   *
+   * Loaded only when something on this page is actually protected — an unused
+   * third-party script on every site would be a cost with no purpose, and a
+   * privacy claim the legal pages do not make.
+   */
+  function needsTurnstile(kind) {
+    return Boolean(CFG.turnstile) && CFG.turnstile.kinds.indexOf(kind) !== -1;
+  }
+
+  function turnstileMount(form) {
+    var node = form.querySelector('[data-jean-slot="turnstile"]');
+    if (node) return node;
+    // The page did not declare one. Create it rather than skipping the
+    // challenge: protection that depends on the model remembering a div is not
+    // protection, and the alternative is a form the server will refuse.
+    node = document.createElement("div");
+    node.setAttribute("data-jean-slot", "turnstile");
+    node.style.margin = "0.75rem 0";
+    var btn = form.querySelector('button[type="submit"], input[type="submit"], button:not([type])');
+    if (btn && btn.parentNode) btn.parentNode.insertBefore(node, btn);
+    else form.appendChild(node);
+    return node;
+  }
+
+  function withTurnstileApi(onReady) {
+    if (window.turnstile) { onReady(); return; }
+    var existing = document.querySelector("[data-jean-ts]");
+    if (existing) { existing.addEventListener("load", onReady); return; }
+    var s = document.createElement("script");
+    s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    s.async = true;
+    s.setAttribute("data-jean-ts", "1");
+    s.onload = onReady;
+    document.head.appendChild(s);
+  }
+
   async function post(url, body) {
     var res = await fetch(url, {
       method: "POST",
@@ -1103,6 +1336,15 @@ function jeanZonedWallClockToUtc(local, timeZone) {
     // The sanitizer already removes any action the model wrote; belt and braces.
     form.removeAttribute("action");
 
+    // V3.4b — the spec flow's React reservation prefilled „today" from
+    // useState, in the browser; static markup cannot bake a date without going
+    // stale. Prefill at bind time instead, with the same UTC slice React used.
+    // Only an EMPTY input: a value the page (or the visitor) set stays.
+    if (kind === "reservation") {
+      var dateInput = form.querySelector('input[type="date"]');
+      if (dateInput && !dateInput.value) dateInput.value = new Date().toISOString().slice(0, 10);
+    }
+
     // One key per form, not per attempt (F80). Minting inside the handler makes
     // every press a new key, which is precisely the case the server's UNIQUE
     // column exists to catch: the request times out, the visitor presses again,
@@ -1110,6 +1352,28 @@ function jeanZonedWallClockToUtc(local, timeZone) {
     // actually succeeds, so a second, genuinely different reservation from the
     // same visitor is not swallowed as a replay.
     var idemKey = newIdemKey();
+
+    // V3.1 — one token per form, refreshed by Cloudflare's own callbacks and
+    // re-minted after a send, because a token is single-use: a visitor who
+    // sends twice would otherwise fail the second time with a challenge on
+    // screen that looks solved.
+    var tsToken = "";
+    var tsWidgetId = null;
+    // Not in preview: a blob-origin iframe is not an origin Cloudflare will
+    // issue for, so the widget would render its own error and read as a broken
+    // form. The preview path returns before submit anyway.
+    if (needsTurnstile(kind) && !CFG.preview) {
+      var tsEl = turnstileMount(form);
+      withTurnstileApi(function () {
+        if (!window.turnstile || tsWidgetId !== null) return;
+        tsWidgetId = window.turnstile.render(tsEl, {
+          sitekey: CFG.turnstile.siteKey,
+          callback: function (token) { tsToken = token; },
+          "expired-callback": function () { tsToken = ""; },
+          "error-callback": function () { tsToken = ""; },
+        });
+      });
+    }
 
     form.addEventListener("submit", async function (event) {
       event.preventDefault();
@@ -1127,6 +1391,14 @@ function jeanZonedWallClockToUtc(local, timeZone) {
         // blob-origin preview cannot reach the public API anyway. Say so rather
         // than failing in a way that reads as "the form is broken".
         say(form, CFG.copy.previewNotice, "info");
+        return;
+      }
+
+      // Refused HERE rather than by the server, which answers a 400 the visitor
+      // cannot act on. The check runs before lock() so the button stays usable
+      // while they solve the challenge.
+      if (needsTurnstile(kind) && !tsToken) {
+        say(form, CFG.copy.errorTurnstile, "error");
         return;
       }
 
@@ -1162,11 +1434,25 @@ function jeanZonedWallClockToUtc(local, timeZone) {
           });
           if (result.ok) {
             idemKey = newIdemKey();
-            say(form, CFG.copy.successReservation, "success");
-            form.reset();
+            succeed(form, CFG.copy.successReservation);
           } else {
             // 409 is the one failure a visitor can act on: pick another time.
             say(form, result.status === 409 ? CFG.copy.errorFullyBooked : errorText(result), "error");
+          }
+        } else if (kind === "waitlist") {
+          // Its own endpoint, keyed by resource when the owner bound one and by
+          // site otherwise — never both, and never a form id (F117).
+          var wl = { email: email };
+          var wlName = fieldValue(form, ["name", "jmeno", "jméno"]);
+          if (wlName) wl.name = wlName;
+          if (typeof CFG.forms.waitlist === "string") wl.resource_id = CFG.forms.waitlist;
+          else wl.site_id = CFG.siteId;
+
+          result = await post(CFG.apiUrl + "/v1/public/waitlist", wl);
+          if (result.ok) {
+            succeed(form, CFG.copy.successWaitlist);
+          } else {
+            say(form, errorText(result), "error");
           }
         } else if (kind === "newsletter_signup") {
           result = await post(CFG.apiUrl + "/v1/public/newsletter/subscribe", {
@@ -1175,26 +1461,42 @@ function jeanZonedWallClockToUtc(local, timeZone) {
             site_id: CFG.siteId,
           });
           if (result.ok) {
-            say(form, result.data.status === "already_subscribed" ? CFG.copy.alreadySubscribed : CFG.copy.successNewsletter, "success");
-            form.reset();
+            succeed(form, result.data.status === "already_subscribed" ? CFG.copy.alreadySubscribed : CFG.copy.successNewsletter);
           } else {
             say(form, errorText(result), "error");
           }
         } else {
+          // contact_form, and only it: the generic forms endpoint is the one
+          // endpoint that takes a form id, and contact_form is the one
+          // capability the platform creates a form for. Anything else routed
+          // here would submit to /forms/undefined/submit (F117).
+          // (No backticks in this section — see the note on errorText above.)
           var formId = CFG.forms[kind];
           var name = fieldValue(form, ["name", "jmeno", "jméno"]);
           var message = fieldValue(form, ["message", "zprava", "zpráva", "text"]);
           if (kind === "contact_form" && !message) { say(form, CFG.copy.errorRequired, "error"); lock(form, false); return; }
 
-          result = await post(CFG.apiUrl + "/v1/public/forms/" + formId + "/submit", {
+          var payload = {
             fields: { name: name, email: email, message: message },
             _hp: "",
-          });
+          };
+          // The server reads this key and no other; sending it only when the
+          // form is protected keeps an unprotected submit byte-identical to
+          // what it was before V3.1.
+          if (needsTurnstile(kind)) payload.turnstile_token = tsToken;
+
+          result = await post(CFG.apiUrl + "/v1/public/forms/" + formId + "/submit", payload);
           if (result.ok) {
-            say(form, CFG.copy.success, "success");
-            form.reset();
+            succeed(form, CFG.copy.success);
           } else {
             say(form, errorText(result), "error");
+          }
+          // Single-use, whichever way it went: a rejected submit invalidates
+          // the token too, so leaving the solved widget on screen would let the
+          // visitor retry into a turnstile_failed they cannot explain.
+          if (tsWidgetId !== null && window.turnstile) {
+            window.turnstile.reset(tsWidgetId);
+            tsToken = "";
           }
         }
       } catch (err) {
@@ -1234,7 +1536,13 @@ function jeanZonedWallClockToUtc(local, timeZone) {
       var nodes = document.querySelectorAll('[data-jean-capability="' + capability + '"]');
       if (nodes.length === 0) return;
 
-      fetch(CFG.apiUrl + "/v1/public/site-widget/" + encodeURIComponent(CFG.siteId) + "/" + encodeURIComponent(capability))
+      // The mount may pin a rendering mode (an availability calendar in
+      // „closures" mode is labelled Zavřeno/Otevřeno, not Obsazeno/Volno). It
+      // travels with the request, or the refresh would overwrite the baked
+      // markup with differently-labelled markup (F127).
+      var mode = nodes[0].getAttribute("data-jean-mode") || "";
+      fetch(CFG.apiUrl + "/v1/public/site-widget/" + encodeURIComponent(CFG.siteId) + "/" + encodeURIComponent(capability)
+        + (mode ? "?mode=" + encodeURIComponent(mode) : ""))
         .then(function (res) { return res.ok ? res.json() : null; })
         .then(function (data) {
           if (!data || typeof data.html !== "string") return;
